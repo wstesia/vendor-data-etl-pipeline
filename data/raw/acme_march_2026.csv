@@ -1,0 +1,6 @@
+SKU,Report Date,Qty Sold,Unit Price,Currency,Weight,Weight Unit,Region
+SKU-1001,2026-03-01,42,12.5,USD,3.2,lb,Midwest
+SKU-1002,2026-03-01,18,8.75,USD,1.1,lb,West
+SKU-1003,2026-03-02,0,15.0,USD,2.2,lb,South
+,2026-03-02,7,6.25,USD,1.0,lb,East
+SKU-1005,2026-03-03,11,20.0,USD,12.0,oz,Midwest
